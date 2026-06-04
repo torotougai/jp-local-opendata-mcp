@@ -1,0 +1,51 @@
+id: yokohama
+name: 横浜市オープンデータポータル
+type: ckan
+status: community
+
+jurisdiction:
+  country: JP
+  level: city
+  prefecture: 神奈川県
+  municipality: 横浜市
+  municipality_code: "14100"
+
+base_url: "https://data.city.yokohama.lg.jp"
+api_base_url: "https://data.city.yokohama.lg.jp/api/3/action"
+
+features:
+  package_search: true
+  package_show: true
+  resource_show: true
+  datastore_search: partial
+
+resource_hosts:
+  allow:
+    - "data.city.yokohama.lg.jp"
+
+default_license_note: "各データセットのライセンスを確認してください。"
+
+rate_limit:
+  min_interval_seconds: 1.0
+  burst: 2
+  cache_ttl_seconds:
+    search: 3600
+    metadata: 21600
+    resource_preview: 86400
+
+category_hints:
+  disaster:
+    - 防災
+    - 避難所
+  health:
+    - AED
+    - 医療
+  facility:
+    - 公共施設
+  population:
+    - 人口
+    - 統計
+
+source:
+  url: "https://data.city.yokohama.lg.jp/api.html"
+  retrieved_at: "2026-06-04T00:00:00+09:00"

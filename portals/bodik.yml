@@ -1,0 +1,46 @@
+id: bodik
+name: BODIK ODCS
+type: ckan
+status: community
+
+jurisdiction:
+  country: JP
+  level: platform
+
+base_url: "https://odcs.bodik.jp"
+api_base_url: "https://odcs.bodik.jp/api/3/action"
+
+features:
+  package_search: true
+  package_show: true
+  resource_show: true
+  datastore_search: partial
+
+resource_hosts:
+  allow:
+    - "odcs.bodik.jp"
+
+default_license_note: "各自治体・各データセットのライセンスを確認してください。"
+
+rate_limit:
+  min_interval_seconds: 1.5
+  burst: 1
+  cache_ttl_seconds:
+    search: 3600
+    metadata: 21600
+    resource_preview: 86400
+
+category_hints:
+  disaster:
+    - 防災
+    - 避難所
+  health:
+    - AED
+  facility:
+    - 公共施設
+  population:
+    - 人口
+
+source:
+  url: "https://odcs.bodik.jp/developers/"
+  retrieved_at: "2026-06-04T00:00:00+09:00"

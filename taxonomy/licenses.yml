@@ -1,0 +1,12 @@
+cc-by:
+  label: CC BY
+  url: "https://creativecommons.org/licenses/by/4.0/"
+cc-by-4.0:
+  label: CC BY 4.0
+  url: "https://creativecommons.org/licenses/by/4.0/"
+odc-by:
+  label: ODC-BY
+  url: "https://opendatacommons.org/licenses/by/"
+unknown:
+  label: unknown
+  url:

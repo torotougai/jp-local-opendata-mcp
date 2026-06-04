@@ -1,0 +1,52 @@
+id: sendai
+name: 仙台市
+type: ckan
+status: core
+
+jurisdiction:
+  country: JP
+  level: city
+  prefecture: 宮城県
+  municipality: 仙台市
+  municipality_code: "04100"
+
+base_url: "https://data.city.sendai.jp"
+api_base_url: "https://data.city.sendai.jp/api/3/action"
+
+features:
+  package_search: true
+  package_show: true
+  resource_show: true
+  datastore_search: partial
+
+resource_hosts:
+  allow:
+    - "data.city.sendai.jp"
+
+default_license_note: "各データセットのライセンスを確認してください。"
+
+rate_limit:
+  min_interval_seconds: 1.0
+  burst: 2
+  cache_ttl_seconds:
+    search: 3600
+    metadata: 21600
+    resource_preview: 86400
+
+category_hints:
+  disaster:
+    - 防災
+    - 避難所
+    - ハザード
+  health:
+    - AED
+    - 医療
+  facility:
+    - 公共施設
+  population:
+    - 人口
+    - 世帯
+
+source:
+  url: "https://data.city.sendai.jp/developer"
+  retrieved_at: "2026-06-04T00:00:00+09:00"

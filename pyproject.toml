@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jp-local-opendata-mcp"
+version = "0.1.0"
+description = "MCP server for searching and safely previewing Japanese local government open data."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "jp-local-opendata-mcp contributors" }]
+keywords = ["mcp", "opendata", "ckan", "japan", "local-government"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Internet :: WWW/HTTP",
+  "Topic :: Scientific/Engineering :: Information Analysis",
+]
+dependencies = [
+  "mcp>=1.13,<2",
+  "pydantic>=2.7",
+  "PyYAML>=6.0.1",
+  "charset-normalizer>=3.3",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8",
+  "ruff>=0.6",
+]
+
+[project.scripts]
+jp-local-opendata-mcp = "jp_local_opendata_mcp.server:main"
+jp-local-opendata-mcp-cli = "jp_local_opendata_mcp.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

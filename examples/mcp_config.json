@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "jp-local-opendata": {
+      "command": "jp-local-opendata-mcp",
+      "args": []
+    }
+  }
+}

@@ -1,0 +1,49 @@
+id: miyagi_dataeye
+name: 宮城県及び市町村共同オープンデータポータルサイト
+type: dataeye
+status: core
+
+jurisdiction:
+  country: JP
+  level: prefecture
+  prefecture: 宮城県
+
+base_url: "https://miyagi.dataeye.jp"
+api_base_url: "https://miyagi.dataeye.jp/ckan_api"
+
+features:
+  package_search: true
+  package_show: true
+  resource_show: true
+  datastore_search: false
+
+resource_hosts:
+  allow:
+    - "miyagi.dataeye.jp"
+
+default_license_note: "各データセットのライセンスと利用条件を確認してください。"
+
+rate_limit:
+  min_interval_seconds: 1.5
+  burst: 1
+  cache_ttl_seconds:
+    search: 3600
+    metadata: 21600
+    resource_preview: 86400
+
+category_hints:
+  disaster:
+    - 防災
+    - 避難所
+  health:
+    - AED
+    - 医療
+  facility:
+    - 公共施設
+  population:
+    - 人口
+    - 統計
+
+source:
+  url: "https://miyagi.dataeye.jp/pages/developer"
+  retrieved_at: "2026-06-04T00:00:00+09:00"

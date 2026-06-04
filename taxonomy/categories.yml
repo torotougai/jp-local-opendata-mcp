@@ -1,0 +1,85 @@
+disaster.shelter:
+  ja:
+    - 避難所
+    - 指定避難所
+    - 指定緊急避難場所
+    - 避難場所
+  aliases:
+    - shelter
+    - disaster
+  policy_keywords:
+    - 防災
+    - 避難所
+    - 指定避難所
+    - 災害対策基本法
+    - 国土強靱化
+    - 自治体支援
+
+health.aed:
+  ja:
+    - AED
+    - 自動体外式除細動器
+  aliases:
+    - aed
+    - health
+  policy_keywords:
+    - AED
+    - 救急医療
+    - 学校安全
+    - 公共施設
+    - 救命講習
+
+facility.public:
+  ja:
+    - 公共施設
+    - 公共施設一覧
+  aliases:
+    - facility
+    - public
+  policy_keywords:
+    - 公共施設
+    - 公共サービス
+    - 施設管理
+
+population.demographics:
+  ja:
+    - 人口
+    - 世帯
+    - 住民基本台帳
+  aliases:
+    - population
+    - demographics
+  policy_keywords:
+    - 人口減少
+    - 少子高齢化
+    - 地方創生
+    - 過疎地域
+    - 地域公共交通
+
+environment.waste:
+  ja:
+    - ごみ
+    - ごみ収集
+    - 資源物
+  aliases:
+    - waste
+    - garbage
+  policy_keywords:
+    - 廃棄物
+    - 資源循環
+    - ごみ収集
+    - リサイクル
+
+tourism.spot:
+  ja:
+    - 観光
+    - 観光施設
+    - 文化財
+  aliases:
+    - tourism
+    - spot
+  policy_keywords:
+    - 観光
+    - 文化財
+    - 地域振興
+    - インバウンド

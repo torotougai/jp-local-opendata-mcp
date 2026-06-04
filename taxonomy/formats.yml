@@ -1,0 +1,25 @@
+CSV:
+  preview: true
+  aliases:
+    - csv
+    - text/csv
+    - tsv
+JSON:
+  preview: true
+  aliases:
+    - json
+    - application/json
+GeoJSON:
+  preview: true
+  aliases:
+    - geojson
+    - application/geo+json
+XLSX:
+  preview: false
+  planned: v0.1.1
+PDF:
+  preview: false
+HTML:
+  preview: false
+ZIP:
+  preview: false

@@ -1,0 +1,52 @@
+id: tokyo
+name: 東京都オープンデータカタログ
+type: ckan
+status: core
+
+jurisdiction:
+  country: JP
+  level: prefecture
+  prefecture: 東京都
+
+base_url: "https://catalog.data.metro.tokyo.lg.jp"
+api_base_url: "https://catalog.data.metro.tokyo.lg.jp/ja/api/action"
+
+features:
+  package_search: true
+  package_show: true
+  resource_show: true
+  datastore_search: partial
+
+resource_hosts:
+  allow:
+    - "catalog.data.metro.tokyo.lg.jp"
+    - "data.storage.data.metro.tokyo.lg.jp"
+    - "portal.data.metro.tokyo.lg.jp"
+
+default_license_note: "各データセットのライセンスを確認してください。東京都オープンデータカタログではCC BYのデータセットが多いですが、推測せず個別メタデータを優先します。"
+
+rate_limit:
+  min_interval_seconds: 1.0
+  burst: 2
+  cache_ttl_seconds:
+    search: 3600
+    metadata: 21600
+    resource_preview: 86400
+
+category_hints:
+  disaster:
+    - 防災
+    - 危機管理
+  health:
+    - AED
+    - 健康
+    - 医療
+  facility:
+    - 公共施設
+  population:
+    - 人口
+    - 住民基本台帳
+
+source:
+  url: "https://catalog.data.metro.tokyo.lg.jp"
+  retrieved_at: "2026-06-04T00:00:00+09:00"
